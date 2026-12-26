@@ -1,8 +1,8 @@
-public class Tiket {
+public abstract class Tiket {
     private String nama;
     private String event;
     private double harga;
-    
+
     public Tiket(String nama, String event, double harga) {
         this.nama = nama;
         this.event = event;
@@ -16,20 +16,20 @@ public class Tiket {
     public void setNama(String nama) { this.nama = nama; }
     public void setEvent(String event) { this.event = event; }
 
-    
     public void setHarga(double harga) {
         if (harga < 0) {
-            
             System.out.println("Harga tidak boleh negatif! Input: " + harga);
-            this.harga = 0; 
+            this.harga = 0;
         } else {
             this.harga = harga;
         }
     }
 
-    public void tampilkanInfo() {
-        System.out.println("Nama  : " + nama);
-        System.out.println("Event : " + event);
-        System.out.println("Harga : Rp " + String.format("%,.0f", harga));
+    protected String infoDasar() {
+        return "Nama  : " + nama + "\n"
+             + "Event : " + event + "\n"
+             + "Harga : Rp " + String.format("%,.0f", harga);
     }
+
+    public abstract String tampilkanInfo();
 }

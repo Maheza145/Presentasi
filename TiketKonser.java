@@ -10,9 +10,9 @@ public class TiketKonser extends Tiket {
     public void setArtis(String artis) { this.artis = artis; }
 
     @Override
-    public void tampilkanInfo() {
-        System.out.println("=== TIKET KONSER ===");
-        super.tampilkanInfo();
-        System.out.println("Artis : " + artis);
+    public String tampilkanInfo() {
+        return "=== TIKET KONSER ===\n"
+             + infoDasar() + "\n"
+             + "Artis : " + artis;
     }
 }

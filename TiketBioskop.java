@@ -3,16 +3,16 @@ public class TiketBioskop extends Tiket {
 
     public TiketBioskop(String nama, String event, double harga, String studio) {
         super(nama, event, harga);
-        this.studio = studio; 
+        this.studio = studio;
     }
 
     public String getStudio() { return studio; }
     public void setStudio(String studio) { this.studio = studio; }
 
     @Override
-    public void tampilkanInfo() {
-        System.out.println("=== TIKET BIOSKOP ===");
-        super.tampilkanInfo();
-        System.out.println("Studio : " + studio); 
+    public String tampilkanInfo() {
+        return "=== TIKET BIOSKOP ===\n"
+             + infoDasar() + "\n"
+             + "Studio : " + studio;
     }
-}   
+}
