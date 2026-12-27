@@ -1,5 +1,5 @@
-import javax.swing.*;
 import java.awt.*;
+import javax.swing.*;
 
 public class TiketGUI extends JFrame {
     private final JTextField namaField = new JTextField(20);
