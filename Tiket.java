@@ -1,4 +1,4 @@
-public abstract class Tiket {
+public abstract class Tiket implements Cetakable {
     private String nama;
     private String event;
     private double harga;
